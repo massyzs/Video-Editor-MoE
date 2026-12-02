@@ -20,12 +20,6 @@ We release all parameters of every model (the 14B and 56B editors and the two ba
 fast-inference scripts for two GPUs and low-GPU-memory scripts that run the 14B model on a 40 GB GPU and the 56B model on a single GPU,
 together with the training code. See [Inference](#inference) for the ready-made launchers.
 
-## Visual comparison
-
-Multi-step editing instructions on the benchmark videos: source video, CoinVE-Edit, MiniMax-H3, Kiwi-Edit (base), Explicit-MoE, MLP-MoE,
-Ours 14B-A8B and Ours 56B-A8B (one frame per clip; [PDF version](assets/visual_comparison.pdf)).
-
-<p align="center"><img src="assets/visual_comparison.png" alt="Visual comparison of multi-step video edits" width="100%"></p>
 
 ## Models
 
